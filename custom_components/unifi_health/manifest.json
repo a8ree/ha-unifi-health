@@ -1,0 +1,13 @@
+{
+  "domain": "unifi_health",
+  "name": "UniFi Health",
+  "codeowners": ["@a8ree"],
+  "config_flow": true,
+  "dependencies": ["unifi"],
+  "documentation": "https://github.com/a8ree/ha-unifi-health",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/a8ree/ha-unifi-health/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

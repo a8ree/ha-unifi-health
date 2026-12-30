@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "UniFi Health",
+        "description": "Every access point gets sensors. Choose the Wi-Fi devices whose signal you also want to follow.",
+        "data": {
+          "clients": "Wi-Fi devices to follow",
+          "unifi_entry_id": "UniFi controller"
+        },
+        "data_description": {
+          "clients": "Pick from the devices connected now, or type a MAC address."
+        }
+      }
+    },
+    "error": {
+      "invalid_mac": "Enter MAC addresses like aa:bb:cc:dd:ee:ff."
+    },
+    "abort": {
+      "no_unifi": "Set up the UniFi Network integration first.",
+      "cannot_connect": "Could not read the controller through the UniFi Network integration.",
+      "already_configured": "That controller is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Wi-Fi devices to follow",
+        "data": {
+          "clients": "Wi-Fi devices to follow"
+        },
+        "data_description": {
+          "clients": "Pick from the devices connected now, or type a MAC address."
+        }
+      }
+    },
+    "error": {
+      "invalid_mac": "Enter MAC addresses like aa:bb:cc:dd:ee:ff."
+    },
+    "abort": {
+      "cannot_connect": "Could not read the controller through the UniFi Network integration."
+    }
+  }
+}
